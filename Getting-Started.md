@@ -1,4 +1,3 @@
-# Getting started
 Neuroimages usually require of specific libraries and programs in order to interpret and work with them. Luckily, there are a wide range of software available for neuroimage processing and visualizing. Here I will put some links on this software.
 
 Most of these tools are available in a wide range of operating systems, but some of them are only available on Linux.
