@@ -1,0 +1,1 @@
+Skull stripping and checking if the skull stripping is correct.
