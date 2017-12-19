@@ -7,6 +7,9 @@ Most of these tools are available in a wide range of operating systems, but some
 These are tools for visualizing image volumes. They are usually used on personal preference.+
 * **MITK Workbench** - [Link](http://mitk.org/wiki/Downloads) One of the most used tools, ideal for visualization of volumes, masks and with a wide array of other helpful options.
 * **BrainSuite** - [Link](http://brainsuite.org/) This one also integrates several preprocessing tools in an interactive way (non-command line). Can be useful for some experiments. I have only used it for visualization, though.
+* **ITKSnap** - [Link](http://www.itksnap.org/pmwiki/pmwiki.php) Another open-source, free program to visualize 3D volumes of different modalities.
+
+It the end, it all boils down to personal preference. Choose the program that suits you better.
 
 ## Processing tools
 * **ANTS** - [Link](https://github.com/ANTsX/ANTs) Very complete library, regarded as state of the art, for brain image processing and registration. Most of the scripts we will use use ANTS. Highly recommended to skim through the tools.
