@@ -21,5 +21,6 @@ Most of the work and the pipelines already implemented and that we will use are 
 ## Other useful links:
 * **ADNI Database** - [Link](http://adni.loni.usc.edu/) We will use data from the ADNI database. In their web page they have a complete explanation of the different types of data available, the different acquisition methods and other useful information.
 * Useful compilation of open source programs and resources for medical imaging visualization: [Link](http://www0.cs.ucl.ac.uk/opensource_mia_ws_2012/links.html)
+* Lectures on neuroimaging methods (I have not done them, but they seem cool enough): [Link](https://www.pathlms.com/ohbm/courses/5158/sections/7784)
 
 I think that it would be interesting to skim through the very complete documentation and examples of the various tools to familiarize with them. 
