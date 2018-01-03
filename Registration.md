@@ -16,6 +16,15 @@ In this file we will describe the procedure to register a database of brain MRI 
 
 ### Instructions
 
+## **New instructions (Really need to expand on this)**
+ - 1. Preprocess images.
+ - 2. Register each baseline to a template.
+ - 3. Use the inverse transformation to register the template mask to each of the baselines.
+ - 4. Apply dilated mask to remove cranium.
+ - 5. Repeat the same for each follow-up, in order to also remove the mask at follow-up space.
+
+## **OLD INSTRUCTIONS**
+
 1. Preprocess all the images, using the file process_image_fromfile.py
 
 This script does normalization, denonising, histogram matching, normalization with respect to a template, and puts the images in another directory, which conserves the structure of the input directory.
