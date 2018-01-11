@@ -2,6 +2,8 @@
 
 This file describes how to do a proper registration from a normally downloaded dataset from the ADNI website to a properly registered dataset.
 
+A good overview of registration using ANTS is located in [https://github.com/ANTsX/ANTs/wiki](https://github.com/ANTsX/ANTs/wiki).
+
 ## Getting Started
 
 In this file we will describe the procedure to register a database of brain MRI image to a given template.
