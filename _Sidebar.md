@@ -9,3 +9,4 @@
   * [Skull Stripping](https://github.com/GerardMJuan/upf-neuroimage-preprocess-hub/wiki/Skull-Stripping)
   * [Segmentation](https://github.com/GerardMJuan/upf-neuroimage-preprocess-hub/wiki/Segmentation)
 * **Other guides**
+  * [Cortical Thickness and Multi atlas labelling](https://github.com/GerardMJuan/upf-neuroimage-preprocess-hub/wiki/Cortical-Thickness-and-Multi-atlas-labelling)
